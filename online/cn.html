@@ -636,6 +636,24 @@
           <p>以作品集方式呈現：實際開發、驗證與部署的能力。</p>
         </div>
         <div class="grid grid-2">
+          <article class="card project wide" style="grid-column:1/-1">
+            <div class="kicker">IEI · Physical AI · Robotics</div>
+            <h3>Physical AI 機器人系統整合 · JAKA Zu7</h3>
+            <p>以 Intel Edge AI 平台為核心，整合多模態 AI 感知、工業通訊與 JAKA Zu7 協作型機械手臂，負責從系統架構設計、模型部署、控制邏輯開發、軟硬體整合至現場展示的完整開發流程。</p>
+            <ul class="bullets">
+              <li><b>系統架構設計：</b>整合 ASR、HSV、OCR、安全偵測、MQTT 與 Modbus 模組，建立跨程序通訊、狀態同步及 Flask Web UI 即時監控機制。</li>
+              <li><b>AI 模型部署：</b>透過 OpenVINO 部署 Qwen3-ASR，結合語音指令解析與 Modbus 控制，實現語音驅動的機械手臂抓取與放置操作。</li>
+              <li><b>電腦視覺應用：</b>開發 OpenCV 多區域 HSV 顏色偵測、OCR 字元辨識及人員安全裝備偵測，支援動態速度調整、警示燈控制與停止機制。</li>
+              <li><b>工業設備整合：</b>開發 Modbus TCP 控制軟體，整合 JAKA Zu7 DI/DO 訊號，支援操作模式切換、速度控制、暫停／恢復與自動抓取。</li>
+              <li><b>系統驗證與展示：</b>完成 AI 推論、MQTT 通訊、設備控制與 Web UI 的端到端整合測試，並支援蘇州 Intel Connection 與上海中國國際工業博覽會（CIIF 2026）現場部署及動態展示。</li>
+            </ul>
+            <div class="taglist"><span class="tag">Physical AI</span><span class="tag">JAKA Zu7</span><span class="tag">OpenVINO</span><span class="tag">Qwen3-ASR</span><span class="tag">OpenCV</span><span class="tag">MQTT</span><span class="tag">Modbus TCP</span><span class="tag">Flask</span></div>
+            <div class="grid grid-2" style="margin-top:16px;align-items:center">
+              <video controls playsinline preload="metadata" style="width:100%;max-height:430px;border-radius:18px;border:1px solid var(--line);background:#f7f9fd" src="https://github.com/user-attachments/assets/791c101a-055c-43fd-a2fd-d31f161ff2d8">您的瀏覽器不支援影片播放。</video>
+              <img style="margin-top:0" src="https://github.com/user-attachments/assets/347f8c06-30ca-474b-bee6-519911168758" alt="JAKA Physical AI 機器人系統展示">
+            </div>
+            <p class="links" style="margin-top:14px"><a href="https://weixin.qq.com/sph/ApQ726noXm" target="_blank" rel="noopener noreferrer">JAKA 專訪影片</a>（需登入微信）</p>
+          </article>
           <article class="card project wide">
             <div class="kicker">IEI · Product Platform</div>
             <h3>AiEi 智慧影像監控平台</h3>
@@ -711,6 +729,8 @@
                 <li>驗證 Geti、EIV、LLM Fine-tuning Tool、Edge AI Sizing Tool、DLStreamer、IPEX 等 Intel AI 軟體工具鏈。</li>
                 <li>驗證 OpenVINO 對 Detection、Classification、Segmentation、Stable Diffusion、LLM、VLM 等模型之部署支援能力。</li>
                 <li>建立跨平台 AI 評測流程，涵蓋模型轉換、部署驗證、效能分析與 Demo 開發。</li>
+                <li>設計與整合 Physical AI 機器人系統，結合多模態 AI 感知、工業通訊、機械手臂控制與即時監控。</li>
+                <li>支援跨地區工程協作、系統整合與展覽部署，赴上海出差累計約 40 天，並參與蘇州 Intel Connection 與上海中國國際工業博覽會（CIIF 2026）現場展示。</li>
               </ul>
               <details open>
                 <summary>代表成果</summary>
@@ -719,6 +739,7 @@
                   <li><b>Can AIBOX：</b>建立即插即用型 Edge AI Box，提供預建模型與 MQTT 標準化輸出。</li>
                   <li><b>半導體 AMR 安全監控：</b>支援透明高架地板、地面開口與人員入侵偵測，提升 AMR 通行安全性。</li>
                   <li><b>Smart Reader：</b>以 AI 視覺讀取傳統類比儀表，協助老舊設備完成數位化。</li>
+                  <li><b>JAKA Physical AI 機器人系統：</b>整合 JAKA Zu7、OpenVINO 語音辨識、電腦視覺、MQTT、Modbus TCP 與 DI/DO 控制，實現語音抓取及具人員安全感知的機械手臂操作。</li>
                 </ul>
               </details>
             </div>
